@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "OYJWde5efvo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Админ\\OneDrive\\Документы\\программки\\c#\\yakovleva-pr10-v5\\yakovleva-pr10-v5\\yakovleva-pr10-v5.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Админ\\.nuget\\packages\\materialdesigncolors\\5.4.0\\materialdesigncolors.5.4.0.nupkg.sha512",
+    "C:\\Users\\Админ\\.nuget\\packages\\materialdesignthemes\\5.4.0\\materialdesignthemes.5.4.0.nupkg.sha512",
+    "C:\\Users\\Админ\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.142\\microsoft.xaml.behaviors.wpf.1.1.142.nupkg.sha512"
+  ],
+  "logs": []
+}
